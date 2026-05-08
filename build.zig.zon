@@ -1,0 +1,15 @@
+.{
+    .name = .zfft,
+    .version = "0.0.0",
+    .fingerprint = 0xd535172be2d1f07,
+    .minimum_zig_version = "0.15.2",
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "test",
+        "Config.zig",
+        "LICENSE",
+        "README.md",
+    },
+}
